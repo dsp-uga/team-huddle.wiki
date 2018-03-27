@@ -1,4 +1,4 @@
-##Welcome to the team-huddle wiki!
+## Welcome to the team-huddle wiki!
 
 # Cilia Segmentation
 Our task is to design an algorithm that learns how to segment cilia. Cilia are microscopic
