@@ -19,4 +19,3 @@
      * [Neural Networks]()
      * [Convolution  Neural Network]()
 - [Drawbacks]()
-- [Optimization]()
