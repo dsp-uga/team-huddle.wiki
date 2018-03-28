@@ -11,7 +11,7 @@
   * [Pre-Processing]()
   * [Output]()
 - [Possible Models]()
-   1. [U-Net]()
+   1. [FCN]()
    2. [Tiramisu]()
    3. [Yet to be named]()
 - [Theory]()
