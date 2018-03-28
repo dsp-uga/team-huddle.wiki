@@ -12,8 +12,9 @@
   * [Output](https://github.com/dsp-uga/team-huddle/wiki/output)
 - Possible Models
    1. [FCN](https://github.com/dsp-uga/team-huddle/wiki/FCN)
-   2. [Tiramisu](https://github.com/dsp-uga/team-huddle/wiki/Tiramisu)
-   3. [Yet to be named]()
+   2. [U-Net]()
+   3. [Tiramisu](https://github.com/dsp-uga/team-huddle/wiki/Tiramisu)
+   4. [Yet to be named]()
 - Theory
      * [Cilia](https://github.com/dsp-uga/team-huddle/wiki/Cilia)
      * [Neural Networks]()
