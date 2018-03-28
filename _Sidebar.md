@@ -12,7 +12,7 @@
   * [Output](https://github.com/dsp-uga/team-huddle/wiki/output)
 - Possible Models
    1. [FCN](https://github.com/dsp-uga/team-huddle/wiki/FCN)
-   2. [U-Net]()
+   2. [U-Net](https://github.com/dsp-uga/team-huddle/wiki/UNet)
    3. [Tiramisu](https://github.com/dsp-uga/team-huddle/wiki/Tiramisu)
    4. [Yet to be named]()
 - Theory
