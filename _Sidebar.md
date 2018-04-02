@@ -6,14 +6,14 @@
   * [Tensorflow](https://github.com/dsp-uga/team-huddle/wiki/Tensorflow)
 - [Image Processing](https://github.com/dsp-uga/team-huddle/wiki/Image-Processing)
 - [Time Series](https://github.com/dsp-uga/team-huddle/wiki/Time-Series)
-- Pre-Processing & Data
-  * [Data](https://github.com/dsp-uga/team-huddle/wiki/Data)
-  * [Pre-Processing](https://github.com/dsp-uga/team-huddle/wiki/PreProcessing)
-  * [Output](https://github.com/dsp-uga/team-huddle/wiki/output)
 - Theory
      * [Cilia](https://github.com/dsp-uga/team-huddle/wiki/Cilia)
      * [Neural Networks]()
      * [Convolution  Neural Network]()
+- Pre-Processing & Data
+  * [Data](https://github.com/dsp-uga/team-huddle/wiki/Data)
+  * [Pre-Processing](https://github.com/dsp-uga/team-huddle/wiki/PreProcessing)
+  * [Output](https://github.com/dsp-uga/team-huddle/wiki/output)
 - Possible Models
    1. [FCN](https://github.com/dsp-uga/team-huddle/wiki/FCN)
    2. [U-Net](https://github.com/dsp-uga/team-huddle/wiki/UNet)
