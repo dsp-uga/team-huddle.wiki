@@ -1,4 +1,4 @@
-# Keras
+# <img src="https://s3.amazonaws.com/keras.io/img/keras-logo-2018-large-1200.png" width="175" height="50" />
 
 Keras is a high-level neural networks API, written in Python and capable of running on top of [TensorFlow](https://github.com/dsp-uga/team-huddle/wiki/Tensorflow), CNTK, or Theano. It was developed with a focus on enabling fast experimentation. Being able to go from idea to result with the least possible delay is key to doing good research.
 
@@ -12,4 +12,5 @@ Installing keras is given in our readme.md
 
 
 ### References
-[Keras](https://keras.io/)
+* [Keras](https://keras.io/)
+* Keras logo is owned by keras.io
