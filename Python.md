@@ -17,3 +17,6 @@ The language's core philosophy is summarized in the document [The Zen of Python]
 ## Programming in Python
  
 Its relatively easy to program in python there are many many courses out there to to help you in understanding python code.As we have used mainly python for this project all files with extension ```.py``` are python files   
+
+### References
+[Wikipedia](https://en.wikipedia.org/wiki/Python_(programming_language))
