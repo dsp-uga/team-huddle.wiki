@@ -1,4 +1,3 @@
-# Results
 We have used multiple networks and below are the results 
 
 Method| Configuration | Dice (training) | Dice (testing) | Personnel 
@@ -10,3 +9,4 @@ Method| Configuration | Dice (training) | Dice (testing) |Personnel
 --- | --- | --- | --- | ---
 U-Net| #epochs:50, #batch:8 | 0.79 | 0.247 | [parya-j](https://github.com/parya-j)
 U-Net| #epochs:100, #batch:8 | 0.91 | 0.258 | [parya-j](https://github.com/parya-j)
+U-Net| #epochs:130, #batch:8 | 0.934 | 0.276 | [parya-j](https://github.com/parya-j)
