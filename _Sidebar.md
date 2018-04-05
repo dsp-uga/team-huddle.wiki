@@ -8,7 +8,7 @@
 - [Time Series](https://github.com/dsp-uga/team-huddle/wiki/Time-Series)
 - Theory
      * [Cilia](https://github.com/dsp-uga/team-huddle/wiki/Cilia)
-     * [Neural Networks]()
+     * [Neural Networks](https://github.com/dsp-uga/team-huddle/wiki/Neural-Networks)
      * [Convolution  Neural Network]()
 - Pre-Processing & Data
   * [Data](https://github.com/dsp-uga/team-huddle/wiki/Data)
