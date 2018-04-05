@@ -1,5 +1,12 @@
-Method| Configuration | Dice (training) | Dice (testing)
---- | --- | --- | ---
-FCN  | #epochs:124, #batch:16 | forgot | 0.243
-U-Net| #epochs:50, #batch:8 | 0.79 | 0.247
-U-Net| #epochs:100, #batch:8 | 0.91 | 0.258
+# Results
+We have used multiple networks and below are the results 
+
+Method| Configuration | Dice (training) | Dice (testing) | Personnel 
+--- | --- | --- | --- | ---
+FCN  | #epochs:124, #batch:16 | N/A | 0.243 | [parya-j](https://github.com/parya-j)
+
+
+Method| Configuration | Dice (training) | Dice (testing) |Personnel
+--- | --- | --- | --- | ---
+U-Net| #epochs:50, #batch:8 | 0.79 | 0.247 | [parya-j](https://github.com/parya-j)
+U-Net| #epochs:100, #batch:8 | 0.91 | 0.258 | [parya-j](https://github.com/parya-j)
