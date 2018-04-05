@@ -7,4 +7,4 @@ Time series analysis can be applied to real-valued, continuous data, discrete nu
 Much like our data is a time series video where each frame is taken in time frame t then the next one is in time frame t+1 and this moves so forth
 
 # References 
-* Wikipedia - (link)[https://en.wikipedia.org/wiki/Time_series]
+* Wikipedia - [link](https://en.wikipedia.org/wiki/Time_series)
