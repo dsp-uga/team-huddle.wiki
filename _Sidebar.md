@@ -9,7 +9,7 @@
 - Theory
      * [Cilia](https://github.com/dsp-uga/team-huddle/wiki/Cilia)
      * [Neural Networks](https://github.com/dsp-uga/team-huddle/wiki/Neural-Networks)
-     * [Convolution  Neural Network]()
+     * [Convolution  Neural Network](https://github.com/dsp-uga/team-huddle/wiki/Convolution-Neural-Network)
 - Pre-Processing & Data
   * [Data](https://github.com/dsp-uga/team-huddle/wiki/Data)
   * [Pre-Processing](https://github.com/dsp-uga/team-huddle/wiki/PreProcessing)
