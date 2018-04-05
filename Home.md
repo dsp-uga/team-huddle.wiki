@@ -6,3 +6,5 @@ Our task was to design an algorithm that learns how to segment cilia. Cilia are 
 ### The final Goal : FIND THAT CILIA!!!!
 Read just like "This is Sparta!!"
 
+<img src="https://media.giphy.com/media/2BG086WOP2Xfi/giphy.gif" width="150" height="50" />
+
