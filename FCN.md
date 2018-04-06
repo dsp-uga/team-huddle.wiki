@@ -9,4 +9,4 @@ Our FCN classifier includes a custom implemented version of Dice Score and also 
 
 # Reference:    
 1. Long, J., Shelhamer, E., & Darrell, T. (2015). Fully convolutional networks for semantic segmentation. In Proceedings of the IEEE conference on computer vision and pattern recognition (pp. 3431-3440).    
-2. https://github.com/JihongJu/keras-fcn
+2. gitHub Repository [https://github.com/JihongJu/keras-fcn](https://github.com/JihongJu/keras-fcn)
