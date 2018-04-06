@@ -15,4 +15,4 @@ U-Net| #epochs:160, #batch:8 | 0.948 | 0.264 | [parya-j](https://github.com/pary
 
 Method| Configuration | Dice (training) | Dice (testing) | Personnel 
 --- | --- | --- | --- | ---
-Optical Flow  | Not applicable | - | - | [AnkitaJo](https://github.com/AnkitaJo)
+Optical Flow  | Not Applicable | - | - | [AnkitaJo](https://github.com/AnkitaJo)
