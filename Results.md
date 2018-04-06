@@ -2,7 +2,7 @@ We have used multiple networks and below are the results
 
 Method| Configuration | Dice (training) | Dice (testing) | Personnel 
 --- | --- | --- | --- | ---
-FCN  | #epochs:124, #batch:16 | N/A | 0.243 | [parya-j](https://github.com/parya-j)
+FCN  | #epochs:124, #batch:16 | 0.929 | 0.243 | [parya-j](https://github.com/parya-j)
 
 
 Method| Configuration | Dice (training) | Dice (testing) |Personnel
