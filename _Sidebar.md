@@ -17,5 +17,5 @@
 - Possible Models
    1. [FCN](https://github.com/dsp-uga/team-huddle/wiki/FCN)
    2. [U-Net](https://github.com/dsp-uga/team-huddle/wiki/UNet)
-   3. [Tiramisu](https://github.com/dsp-uga/team-huddle/wiki/Tiramisu)
+   3. [Optical Flow](https://github.com/dsp-uga/team-huddle/wiki/Tiramisu)
 - [Results](https://github.com/dsp-uga/team-huddle/wiki/Results)
