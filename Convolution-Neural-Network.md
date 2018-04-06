@@ -7,3 +7,6 @@ In machine learning, a convolutional neural network (CNN, or ConvNet) is a class
 ### Examples of a good CNN network
 * VGG
 * Resnet
+
+
+Image is from Wiki and not owned by as in anyway
