@@ -1,5 +1,5 @@
 ### Contents
-- [Environments Setting]()
+- Environments Setting
   * [Python](https://github.com/dsp-uga/team-huddle/wiki/Python)
   * [Google Cloud Platform](https://github.com/dsp-uga/team-huddle/wiki/Google-Cloud-Platform)
   * [Keras](https://github.com/dsp-uga/team-huddle/wiki/Keras)
