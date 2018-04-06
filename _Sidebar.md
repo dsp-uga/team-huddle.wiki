@@ -10,9 +10,8 @@
      * [Cilia](https://github.com/dsp-uga/team-huddle/wiki/Cilia)
      * [Neural Networks](https://github.com/dsp-uga/team-huddle/wiki/Neural-Networks)
      * [Convolution  Neural Network](https://github.com/dsp-uga/team-huddle/wiki/Convolution-Neural-Network)
-- Pre-Processing & Data
+- Post-Processing & Data
   * [Data](https://github.com/dsp-uga/team-huddle/wiki/Data)
-  * [Pre-Processing](https://github.com/dsp-uga/team-huddle/wiki/PreProcessing)
   * [Output](https://github.com/dsp-uga/team-huddle/wiki/output)
 - Possible Models
    1. [FCN](https://github.com/dsp-uga/team-huddle/wiki/FCN)
